@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.zip
+llm_handout/data/train_corpus.txt
+llm_handout/starter/ckpt_*.pt
+llm_handout/starter/model_*backup*.py
+llm_handout/starter/model_swiglu_temp.py
+llm_handout/starter/model_experimental_backup.py
+llm_handout/starter/tokenizer_byte_backup.py
+llm_handout/starter/train_*backup*.py
+llm_handout/starter_hindi_oversample/
